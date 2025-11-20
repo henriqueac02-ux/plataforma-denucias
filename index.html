@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Enviar Denúncia — Plataforma</title>
+  <link rel="stylesheet" href="assets/css/estilo.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Enviar Denúncia</h1>
+    <p>Envie um texto ou grave um áudio. A denúncia é anônima.</p>
+
+    <section class="card">
+      <label for="texto">Descrição (opcional)</label>
+      <textarea id="texto" rows="6" placeholder="Descreva o ocorrido..."></textarea>
+
+      <label for="arquivo">Áudio (opcional)</label>
+      <input type="file" id="arquivo" accept="audio/*" />
+
+      <div class="acoes">
+        <button id="btn-enviar">Enviar denúncia</button>
+        <button id="btn-enviar-audio" class="secundario">Enviar somente áudio</button>
+      </div>
+
+      <div id="resultado" class="resultado"></div>
+
+      <hr />
+      <a href="status.html">Consultar status por código</a> · <a href="painel.html">Abrir painel (admin)</a>
+    </section>
+  </main>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
